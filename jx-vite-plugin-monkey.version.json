@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T10:32:38.331Z",
+  "generatedAt": "2026-12-02T10:17:32.278Z",
   "modules": [
     {
       "id": "jx-work-assistant",
       "name": "JX Work Assistant",
-      "version": "0.7.1",
-      "releaseNotes": "查找更新版本：add 新插件检测。"
+      "version": "0.7.2",
+      "releaseNotes": "新增DESIGN.md，新增插件。"
     },
     {
       "id": "example",
@@ -44,6 +44,12 @@
       "releaseNotes": "调整列设置【事件】。"
     },
     {
+      "id": "jx-gtm-analyzer",
+      "name": "JX - GTM 容器分析",
+      "version": "26.12.02",
+      "releaseNotes": "初始版本"
+    },
+    {
       "id": "jx-nav-blocker",
       "name": "JX - 页面跳转拦截器",
       "version": "26.11.9",
@@ -52,7 +58,7 @@
     {
       "id": "jx-reader",
       "name": "JX Reader",
-      "version": "26.11.281",
+      "version": "26.12.1",
       "releaseNotes": "优化阅读器"
     },
     {
