@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:17:32.278Z",
+  "generatedAt": "2026-12-02T16:37:58.472Z",
   "modules": [
     {
       "id": "jx-work-assistant",
@@ -46,7 +46,7 @@
     {
       "id": "jx-gtm-analyzer",
       "name": "JX - GTM 容器分析",
-      "version": "26.12.02",
+      "version": "26.12.03",
       "releaseNotes": "初始版本"
     },
     {
