@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:45:52.146Z",
+  "generatedAt": "2026-12-03T15:05:57.115Z",
   "modules": [
     {
       "id": "jx-work-assistant",
@@ -46,7 +46,7 @@
     {
       "id": "jx-gtm-analyzer",
       "name": "JX - GTM 容器分析",
-      "version": "26.12.03",
+      "version": "26.12.031",
       "releaseNotes": "初始版本"
     },
     {
@@ -56,16 +56,16 @@
       "releaseNotes": "unsafeWindow版本。"
     },
     {
-      "id": "jx-reader",
-      "name": "JX Reader",
-      "version": "26.12.1",
-      "releaseNotes": "优化阅读器"
-    },
-    {
       "id": "jx-var-hook",
       "name": "JX - 变量 Hook",
       "version": "26.11.24",
       "releaseNotes": "初始版本。"
+    },
+    {
+      "id": "jx-viewer",
+      "name": "JX Viewer",
+      "version": "26.12.3",
+      "releaseNotes": "支持网页与本地内容"
     }
   ]
 }
