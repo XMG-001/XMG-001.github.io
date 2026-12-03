@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T16:37:58.472Z",
+  "generatedAt": "2026-12-03T09:45:52.146Z",
   "modules": [
     {
       "id": "jx-work-assistant",
       "name": "JX Work Assistant",
-      "version": "0.7.2",
-      "releaseNotes": "新增DESIGN.md，新增插件。"
+      "version": "0.7.3",
+      "releaseNotes": "style调整，新增css全局变量；GTM分析插件迭代。"
     },
     {
       "id": "example",
