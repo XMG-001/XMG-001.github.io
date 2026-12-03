@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T15:05:57.115Z",
+  "generatedAt": "2026-12-03T15:53:01.942Z",
   "modules": [
     {
       "id": "jx-work-assistant",
       "name": "JX Work Assistant",
-      "version": "0.7.3",
-      "releaseNotes": "style调整，新增css全局变量；GTM分析插件迭代。"
+      "version": "0.7.4",
+      "releaseNotes": "构建时约束plugin内部import范围，新增清除未注册插件缓存功能。"
     },
     {
       "id": "example",
