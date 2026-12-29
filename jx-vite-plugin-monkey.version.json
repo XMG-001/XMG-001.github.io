@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:56:27.881Z",
+  "generatedAt": "2026-12-29T09:20:06.335Z",
   "modules": [
     {
       "id": "jx-work-assistant",
@@ -22,8 +22,8 @@
     {
       "id": "jx-batch-list",
       "name": "JX - 列表批量操作助手",
-      "version": "26.11.25",
-      "releaseNotes": "重构为独立插件，支持模板、元素拾取和批量操作。"
+      "version": "26.11.26",
+      "releaseNotes": "样式微调"
     },
     {
       "id": "jx-button-generator",
