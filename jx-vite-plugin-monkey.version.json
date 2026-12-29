@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:20:06.335Z",
+  "generatedAt": "2026-12-29T10:06:46.018Z",
   "modules": [
     {
       "id": "jx-work-assistant",
@@ -34,8 +34,8 @@
     {
       "id": "jx-consent-inspector",
       "name": "JX - 同意状态监测器",
-      "version": "26.11.24",
-      "releaseNotes": "完善了获取google内部同意状态的逻辑。"
+      "version": "26.11.25",
+      "releaseNotes": "样式微调"
     },
     {
       "id": "jx-ga4-monitor",
