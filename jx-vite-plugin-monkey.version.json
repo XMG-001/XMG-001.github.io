@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:03:26.703Z",
+  "generatedAt": "2026-12-30T08:30:23.606Z",
   "modules": [
     {
       "id": "jx-work-assistant",
@@ -8,7 +8,7 @@
       "releaseNotes": "调整更新版本模块和显示/收起面板按钮。"
     },
     {
-      "id": "example",
+      "id": "example1",
       "name": "JX - 示例插件1",
       "version": "0.0.1",
       "releaseNotes": "初始版本。"
