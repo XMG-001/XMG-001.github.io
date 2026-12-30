@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T08:30:23.606Z",
+  "generatedAt": "2026-12-30T08:53:53.540Z",
   "modules": [
     {
       "id": "jx-work-assistant",
       "name": "JX Work Assistant",
-      "version": "0.8.1",
-      "releaseNotes": "调整更新版本模块和显示/收起面板按钮。"
+      "version": "0.8.2",
+      "releaseNotes": "调整发现更新模块"
     },
     {
       "id": "example1",
